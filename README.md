@@ -47,7 +47,7 @@ Progress over perfection · Steady daily learning · Documenting experiments and
 ### GitHub Journey
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=tiwariayushi2020-prog&theme=rose&hide_border=true&show_icons=true" alt="Aayushi's GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.shion.dev/api?username=aayuverse&theme=rose&hide_border=true&show_icons=true" alt="Aayushi's GitHub Stats" height="165" />
 </p>
 
 <br>
