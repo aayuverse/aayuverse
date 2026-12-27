@@ -4,7 +4,7 @@
 
 <br>
 
-# Aayushi Tiwari 🌸
+# Aayuu 🌸
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=2200&color=C98CA7&center=true&vCenter=true&width=600&height=45&lines=Bloom+at+your+own+pace%2C+learn+one+line+at+a+time.;Soft+heart%2C+curious+mind%2C+steady+progress.;Drifting+through+code+with+the+peace+of+a+jellyfish." alt="Typing SVG" />
 
